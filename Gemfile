@@ -4,7 +4,7 @@ source "https://rubygems.org"
 
 gemspec
 
-gem "baslash",                 path: "../baslash"
+gem "baslash",                 path: "../../bash0C7/baslash"
 gem "rb-foundation-model-mac", path: "../rb-foundation-model-mac"
 gem "rb-natural-language-mac", path: "../rb-natural-language-mac"
 gem "rb-translation-mac",      path: "../rb-translation-mac"
